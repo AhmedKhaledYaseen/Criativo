@@ -77,17 +77,6 @@ Criativo/
    Simply open index.html in any modern web browser.
    ```
 
-   Or use a local development server:
-   ```bash
-   # Using VS Code Live Server extension
-   # Right-click index.html → "Open with Live Server"
-
-   # Or using Python
-   python -m http.server 8000
-
-   # Or using Node.js
-   npx serve .
-   ```
 
 No build steps, no dependencies to install — it just works.
 
