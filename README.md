@@ -73,7 +73,7 @@ Criativo/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/Criativo.git
+   git clone https://github.com/AhmedKhaledYaseen/Criativo.git
    ```
 
 2. **Open in browser**
